@@ -75,7 +75,7 @@ footer a{color:inherit}
 </section>
 <h3 data-k="apps"></h3>
 <section class="apps">
-<a class="app" href="https://play.google.com/apps/testing/app.itqane.faraid" target="_blank" rel="noopener"><img src="img/itqan.webp" alt=""><div><b id="itqn">Itqân al-Farâ'id</b><span data-k="itqan_d"></span><br><em>Google Play</em></div></a>
+<a class="app" href="https://play.google.com/apps/testing/app.itqane.faraid" target="_blank" rel="noopener"><img src="img/itqan.webp" alt=""><div><b>Itqân</b><span data-k="itqan_d"></span><br><em>Google Play</em></div></a>
 <div class="app"><div class="ph">ق</div><div><b>Itqân al-Qur'ân</b><span data-k="qapp_d"></span><br><em data-k="soon"></em></div></div>
 </section>
 <p class="pc" data-k="pc"></p>
@@ -91,8 +91,7 @@ function pick(){const q=new URLSearchParams(location.search).get('lang');if(q&&T
 const sel=$('lng');ORDER.forEach(l=>{const o=document.createElement('option');o.value=l;o.textContent=NAMES[l];sel.appendChild(o)});
 function apply(L){const t=T[L];document.documentElement.lang=L;document.documentElement.dir=RTL.includes(L)?'rtl':'ltr';sel.value=L;
  $('lnglbl').textContent=t.lang;$('t').innerHTML=E(t.t);$('tag').innerHTML=E(t.tag);document.title=t.t+' · itqan4all';
- $('itqn').textContent=['ar','ur','fa'].includes(L)?'إتقان الفرائض':"Itqân al-Farâ'id";
-  document.querySelectorAll('[data-k]').forEach(n=>n.innerHTML=E(t[n.dataset.k]));
+ document.querySelectorAll('[data-k]').forEach(n=>n.innerHTML=E(t[n.dataset.k]));
  for(const s of ['coran','sira','tiers']){const a=$('c-'+s),ok=AV[s].includes(L);a.href=s+'/'+(ok&&L!=='fr'?'?lang='+L:'');a.querySelector('.ny').textContent=ok?'':t.notyet}
  try{localStorage.setItem('itqan_lang',L)}catch(e){}}
 sel.addEventListener('change',()=>apply(sel.value));apply(pick());
